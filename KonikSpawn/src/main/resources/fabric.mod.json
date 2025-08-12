@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "konikspawn",
+  "version": "1.0.0",
+  "name": "KonikSpawn Mod",
+  "description": "Mod dodający komendę /konikspawn do spawnowania pokemonów z Cobblemon według tierów",
+  "authors": [
+    "TwójNick"
+  ],
+  "contact": {
+    "sources": "https://github.com/twoje-repo"
+  },
+  "license": "MIT",
+  "icon": "assets/konikspawn/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.konikspawn.KonikSpawnMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.6",
+    "fabric": "*",
+    "minecraft": "1.21.1",
+    "cobblemon": "*"
+  }
+}
